@@ -1,0 +1,343 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary: #7379df;
+  --primary-dark: #5d63c9;
+  --purple: #9b83df;
+  --text: #303650;
+  --muted: #9299ae;
+  --border: #ececf4;
+  --background: #f5f6fc;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 10% 5%, #e9eaff 0%, transparent 35%),
+    radial-gradient(ellipse at 95% 40%, #f0eaff 0%, transparent 30%),
+    #f6f7fc;
+  color: var(--text);
+  font-family: 'Be Vietnam Pro', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  position: relative;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(15px);
+  color: var(--text);
+  text-align: center;
+  padding: 30px 20px;
+  border-bottom: 1px solid rgba(225, 226, 240, 0.8);
+  box-shadow: 0 5px 25px rgba(61, 66, 120, 0.045);
+}
+
+.header h1 {
+  margin: 0 0 9px;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+  background: linear-gradient(100deg, #6375d9, #a17bdc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.header p {
+  margin: 0;
+  color: #989db2;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* =========================
+   MAIN PAGE
+========================= */
+
+.page {
+  max-width: 760px;
+  margin: 42px auto;
+  padding: 0 20px;
+  min-height: 65vh;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.page > button {
+  background: linear-gradient(120deg, #737fe4, #9a83e2);
+  color: white;
+  border: none;
+  border-radius: 11px;
+  padding: 12px 21px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  box-shadow: 0 6px 16px rgba(115, 127, 228, 0.23);
+  transition: all 0.25s ease;
+}
+
+.page > button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(115, 127, 228, 0.3);
+  filter: brightness(1.04);
+}
+
+.page > button:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* =========================
+   NEWS FEED
+========================= */
+
+.feed {
+  margin-top: 30px;
+}
+
+.feed h2 {
+  position: relative;
+  color: #343b5b;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+  margin: 0 0 23px;
+  padding: 4px 0 4px 17px;
+}
+
+.feed h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 5px;
+  height: 28px;
+  border-radius: 10px;
+  background: linear-gradient(#7183e9, #ad8be9);
+}
+
+/* =========================
+   POST CARD
+========================= */
+
+.post-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(232, 233, 244, 0.95);
+  border-radius: 19px;
+  padding: 23px 25px;
+  margin: 18px 0;
+  box-shadow:
+    0 3px 8px rgba(48, 54, 100, 0.025),
+    0 10px 30px rgba(48, 54, 100, 0.045);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.post-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 3px;
+  height: 0;
+  background: linear-gradient(#7485e9, #ad8be9);
+  border-radius: 0 5px 5px 0;
+  transition: height 0.3s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  border-color: #e0e1fa;
+  box-shadow:
+    0 8px 18px rgba(48, 54, 100, 0.045),
+    0 18px 38px rgba(48, 54, 100, 0.07);
+}
+
+.post-card:hover::before {
+  height: 100%;
+}
+
+/* =========================
+   AUTHOR INFORMATION
+========================= */
+
+.post-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+
+.post-meta strong {
+  color: #343b59;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.1px;
+}
+
+.post-meta span {
+  color: #a1a6b8;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* =========================
+   POST CONTENT
+========================= */
+
+.post-card p {
+  color: #626b84;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 2;
+  letter-spacing: 0.05px;
+  margin: 0;
+  padding: 3px 0 19px;
+  overflow-wrap: anywhere;
+}
+
+/* =========================
+   POST ACTIONS
+========================= */
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #f0f0f6;
+  padding-top: 16px;
+}
+
+.post-actions span {
+  color: #9299ae;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.post-actions button {
+  background: #f0f0ff;
+  color: #7478d7;
+  border: 1px solid #e9e9ff;
+  border-radius: 10px;
+  padding: 9px 18px;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: none;
+  transition: all 0.25s ease;
+}
+
+.post-actions button:hover {
+  background: linear-gradient(120deg, #7582e7, #9a82e0);
+  border-color: transparent;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 13px rgba(115, 127, 228, 0.2);
+}
+
+.post-actions button:active {
+  transform: scale(0.96);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  position: relative;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 50px;
+  background: rgba(255, 255, 255, 0.85);
+  border-top: 1px solid #e9eaf3;
+  color: #969bb0;
+  font-size: 11px;
+  letter-spacing: 0.2px;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5fb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d0d1eb;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999de0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 23px 14px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .page {
+    margin: 28px auto;
+    padding: 0 14px;
+  }
+
+  .feed {
+    margin-top: 24px;
+  }
+
+  .feed h2 {
+    font-size: 20px;
+  }
+
+  .post-card {
+    padding: 18px;
+    border-radius: 15px;
+  }
+
+  .post-card p {
+    font-size: 12px;
+  }
+
+  .footer {
+    margin-top: 30px;
+  }
+}
